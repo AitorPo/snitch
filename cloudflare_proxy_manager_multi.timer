@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodic execution of Cloudflare Proxy Manager Multi-Server
+Requires=cloudflare_proxy_manager_multi.service
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

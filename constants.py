@@ -1,0 +1,12 @@
+ZONE_ID = '<YOUR_CLOUDFLARE_ZONE_ID>'
+READ_TOKEN = '<YOUR_CLOUDFLARE_READ_TOKEN>'
+EDIT_TOKEN = '<YOUR_CLOUDFLARE_EDIT_TOKEN>'
+CLOUDFLARE_DNS_RECORD_BASE_URL = f'https://api.cloudflare.com/client/v4/zones/{ZONE_ID}/dns_records'
+
+# Define all servers to manage: (SERVER_NAME, DNS_ID, SERVER_IP)
+SERVERS = [
+    ('<YOUR_DNS>', '<YOUR_DNS_ID>', '<YOUR_SERVER_IP>'),
+]
+DNS_RECORD_IDS = {
+    '<YOUR_DNS>': '<YOUR_DNS_ID',
+}

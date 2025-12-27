@@ -1,0 +1,14 @@
+[Unit]
+Description=Cloudflare Proxy Manager Multi-Server - Manages proxy for multiple domains based on IP blocking status
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /root/cloudflare_proxy_manager_multi.py
+WorkingDirectory=/root
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
